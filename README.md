@@ -1,6 +1,6 @@
 # Adam Ali
 
-Research in biomedical engineering, astrophysics and acoustic ecology. A common question across these projects is how the way a signal is measured affects the conclusions drawn from it.
+TA at the University of Jordan. Research in biomedical engineering, astrophysics and acoustic ecology. A common question across these projects is how the way a signal is measured affects the conclusions drawn from it.
 
 ## Research software
 
